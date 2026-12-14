@@ -1,0 +1,9 @@
+{
+  "name": "fabrika-oprosnikov",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Фабрика опросников — статический прототип на открытых данных Википедии и Wikimedia Commons",
+  "scripts": {
+    "start": "npx --yes serve . -l 5173"
+  }
+}
